@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineFlix – Watch movies and shows</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="navbar">
+    <a href="#" class="logo" data-view="home">CINEFLIX</a>
+    <nav>
+      <button class="active" data-view="home">Home</button>
+      <button data-view="tv">TV Shows</button>
+      <button data-view="movie">Movies</button>
+      <button data-view="list">My List</button>
+    </nav>
+    <input id="search" type="search" placeholder="🔍 Titles or genres" aria-label="Search">
+    <button class="avatar" id="avatar" aria-label="Profile">U</button>
+  </header>
+
+  <main>
+    <section id="hero">
+      <div class="hero-text">
+        <h1 id="heroTitle"></h1>
+        <p id="heroMeta"></p>
+        <p id="heroDesc"></p>
+        <button class="btn light" id="heroPlay">▶ Play</button>
+        <button class="btn" id="heroInfo">ⓘ More Info</button>
+      </div>
+    </section>
+
+    <div id="filters"></div>
+    <div id="rows"></div>
+  </main>
+
+  <footer>CineFlix is an educational demo project. Movie artwork belongs to its owners.</footer>
+
+  <dialog id="modal">
+    <button class="close" id="close" aria-label="Close">✕</button>
+    <div id="media"></div>
+    <div class="info">
+      <h2 id="mTitle"></h2>
+      <p id="mMeta"></p>
+      <p id="mDesc"></p>
+      <button class="btn light" id="mPlay">▶ Play trailer</button>
+      <button class="btn" id="mList"></button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
